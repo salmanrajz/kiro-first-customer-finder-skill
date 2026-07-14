@@ -1,0 +1,37 @@
+{
+  "name": "kiro-first-customer-finder-skill",
+  "version": "0.1.0",
+  "description": "A Kiro skill that finds evidence-backed potential first customers from recent public signals.",
+  "license": "MIT",
+  "author": "Francesco Mistero",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salmanrajz/kiro-first-customer-finder-skill.git"
+  },
+  "homepage": "https://github.com/salmanrajz/kiro-first-customer-finder-skill#readme",
+  "bugs": {
+    "url": "https://github.com/salmanrajz/kiro-first-customer-finder-skill/issues"
+  },
+  "bin": {
+    "kiro-first-customer-finder-skill": "scripts/install.js"
+  },
+  "files": [
+    "first-customer-finder",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "kiro",
+    "skill",
+    "startup",
+    "customers",
+    "early-adopters",
+    "prospecting",
+    "customer-discovery",
+    "founders"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
